@@ -1,0 +1,7 @@
+export type Settings = Record<string, any>;
+export type Page = { id: string; slug: string; title: string; nav_label: string | null; show_in_nav: boolean; published: boolean; position: number; seo_title: string | null; seo_description: string | null };
+export type Section = { id: string; page_id: string; type: string; position: number; visible: boolean; data: Record<string, any> };
+export type Post = { id: string; slug: string; title: string; excerpt: string | null; content: string; cover_url: string | null; author: string | null; tags: string[]; published: boolean; published_at: string | null; created_at: string; updated_at: string; format?: string; seo_title?: string | null; seo_description?: string | null; featured?: boolean; reading_minutes?: number | null };
+export type FormField = { id: string; type: string; label: string; placeholder?: string; required?: boolean; options?: string; width?: 'full' | 'half' | 'third'; help?: string; accept?: string; max_mb?: number; default?: string };
+export type FormDef = { id: string; name: string; fields: FormField[]; settings: Record<string, any>; created_at?: string; updated_at?: string };
+export type Job = { id: string; slug: string; title: string; department: string | null; location: string | null; employment_type: string | null; experience: string | null; salary: string | null; summary: string | null; description: string | null; form_id: string | null; closes_on: string | null; published: boolean; position: number; created_at: string; updated_at: string };
